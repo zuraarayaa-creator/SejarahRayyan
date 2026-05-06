@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Sejarah Bogor</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #2b1d0e;
+    color: #f5e6c8;
+     padding: 0 10px;
+}
+
+/* NAVBAR */
+nav {
+    background: #2b1d0e;
+    padding: 12px;
+    text-align: center;
+}
+nav a {
+    color: #c9a66b;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    background: #3e2a14;
+    border-bottom: 3px solid #c9a66b;
+}
+
+/* SECTION */
+.section {
+    display: none;
+    max-width: 750px; /* DIPERKECIL BIAR GA KELEBARAN */
+    margin: 40px auto;
+    padding: 20px;
+}
+.active {
+    display: block;
+}
+
+/* CARD */
+.card {
+    background: #3a2613;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #c9a66b;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+h2 { color: #e6c07b; }
+
+p {
+    text-align: justify;
+    line-height: 1.9;
+    margin-bottom: 20px; /* BIAR KE BAWAH */
+       text-indent: 2em;
+}
+
+/* BUTTON */
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #c9a66b;
+    color: #2b1d0e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* IMAGE */
+img {
+    display: none;
+    margin-top: 15px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    border: 2px solid #c9a66b;
+}
+
+/* SLIDER */
+.slider {
+    display: none;
+    margin-top: 15px;
+    position: relative;
+}
+.slide {
+    display: none;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    border: 2px solid #c9a66b;
+    max-height: 300px;
+    object-fit: contain;
+}
+.slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #c9a66b;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+.slider button:first-child { left: 0; }
+.slider button:last-child { right: 0; }
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: #3e2a14;
+    border-top: 2px solid #c9a66b;
+}
+footer p {
+    margin: 0; 
+}
+
+/* GAMBAR TENGAH */
+img, .slide {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+/* HERO */
+.hero {
+    height: 300px;
+    background: url("Rusa di halaman Istana Bogor, Jawa Barat, Indonesia.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+.hero-text {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+.hero-text h1 {
+    font-size: 36px;
+}
+.hero-text p {
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('istana')">Istana Bogor</a>
+    <a onclick="showPage('kebun')">Kebun Raya</a>
+</nav>
+
+<header>
+    <h1>Jejak Sejarah Belanda di Bogor</h1>
+</header>
+
+<div class="hero">
+    <div class="hero-text">
+        <h1>Warisan Sejarah di Bogor</h1>
+        <p>Jejak peninggalan Belanda yang masih hidup hingga saat ini</p>
+    </div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="section active">
+    <div class="card">
+
+        <p>
+Bogor merupakan salah satu kota di Indonesia yang memiliki banyak jejak sejarah dari masa penjajahan Belanda. Hingga saat ini, berbagai peninggalan tersebut masih dapat ditemukan dan menjadi bagian dari kehidupan masyarakat. Warisan ini tidak hanya menjadi bukti masa lalu, tetapi juga memiliki nilai penting dalam perkembangan kota Bogor dari waktu ke waktu.
+        </p>
+
+        <p>
+Keberadaan peninggalan sejarah ini menunjukkan bahwa Bogor memiliki peran yang cukup penting pada masa kolonial. Berbagai bangunan dan kawasan yang dibangun pada masa itu masih berdiri kokoh dan tetap dimanfaatkan hingga sekarang, meskipun telah mengalami penyesuaian dengan kebutuhan zaman.
+        </p>
+
+        <p>
+Peninggalan Belanda di Bogor juga mencerminkan bagaimana pengaruh budaya dan ilmu pengetahuan berkembang pada masa tersebut. Hal ini dapat dilihat dari perencanaan kawasan, fungsi bangunan, serta tujuan pembangunannya yang tidak hanya bersifat sementara, tetapi juga memiliki nilai jangka panjang.
+        </p>
+
+        <p>
+Beberapa warisan tersebut bahkan telah menjadi tempat yang dikenal luas oleh masyarakat, baik sebagai pusat kegiatan penting maupun sebagai lokasi edukasi dan wisata. Keberadaannya memberikan manfaat yang berkelanjutan dan tetap relevan dalam kehidupan modern saat ini.
+        </p>
+
+        <p>
+Melalui pembahasan ini, kita akan mengenal lebih dekat dua warisan penting yang ada di Bogor. Keduanya memiliki peran besar dalam sejarah dan perkembangan Indonesia, serta menjadi contoh bagaimana peninggalan masa lalu dapat terus dijaga dan dimanfaatkan hingga sekarang.
+        </p>
+<p>
+Dalam pembahasan selanjutnya, perhatian akan difokuskan pada dua warisan bersejarah yang paling dikenal di Bogor, yaitu Istana Bogor dan Kebun Raya Bogor. Kedua tempat ini memiliki latar belakang yang berbeda, namun sama-sama menunjukkan pentingnya peran Bogor pada masa kolonial. Selain itu, keduanya juga masih dimanfaatkan hingga sekarang dan menjadi bagian penting dalam kehidupan masyarakat, baik dalam bidang pemerintahan maupun ilmu pengetahuan.
+</p>
+    </div>
+</div>
+
+<!-- ISTANA -->
+<div id="istana" class="section">
+    <div class="card">
+        <h2>Istana Bogor</h2>
+        <p>
+<p>
+Istana Bogor merupakan salah satu bangunan bersejarah yang sangat penting di Kota Bogor dan memiliki peran besar sejak masa penjajahan Belanda. Istana ini pertama kali dibangun pada tahun 1745 oleh Gubernur Jenderal Belanda, Baron van Imhoff. Tujuan awal pembangunan istana ini adalah sebagai tempat peristirahatan para pejabat tinggi Belanda karena kondisi alam Bogor yang sejuk, nyaman, dan jauh dari suasana panas serta padatnya Batavia (sekarang Jakarta).
+</p>
+
+<p>
+Pada masa awal berdirinya, istana ini dikenal dengan nama Buitenzorg yang berarti “tanpa kekhawatiran”. Nama tersebut menggambarkan fungsi utamanya sebagai tempat untuk beristirahat dan menenangkan diri. Lingkungan sekitar istana yang dipenuhi pepohonan dan udara segar menjadikan tempat ini sangat ideal bagi para penguasa Belanda untuk melepas penat dari aktivitas pemerintahan.
+</p>
+
+<p>
+Namun, perjalanan Istana Bogor tidak selalu berjalan mulus. Pada tahun 1834, terjadi gempa bumi besar yang menyebabkan sebagian bangunan istana mengalami kerusakan parah. Setelah peristiwa tersebut, pemerintah kolonial Belanda melakukan perbaikan besar-besaran dan membangun kembali istana dengan struktur yang lebih kuat dan desain yang lebih kokoh. Bentuk bangunan yang kita lihat saat ini merupakan hasil dari proses perbaikan tersebut.
+</p>
+
+<p>
+Seiring waktu, Istana Bogor tidak hanya berfungsi sebagai tempat tinggal, tetapi juga menjadi pusat kegiatan penting pemerintahan kolonial. Banyak keputusan penting yang diambil di tempat ini, sehingga menjadikannya salah satu lokasi strategis dalam sejarah pemerintahan Hindia Belanda. Hal ini menunjukkan bahwa Istana Bogor memiliki peran yang sangat besar dalam perjalanan sejarah Indonesia pada masa itu.
+</p>
+
+<p>
+Setelah Indonesia merdeka pada tahun 1945, Istana Bogor mengalami perubahan fungsi yang sangat penting. Istana ini kemudian menjadi salah satu Istana Kepresidenan Republik Indonesia. Presiden pertama Indonesia, Soekarno, sering menggunakan Istana Bogor sebagai tempat untuk menerima tamu negara dan menyelenggarakan berbagai acara kenegaraan. Hingga saat ini, istana tersebut masih digunakan untuk kegiatan resmi pemerintahan.
+</p>
+
+<p>
+Selain memiliki nilai sejarah yang tinggi, Istana Bogor juga dikenal karena keindahan lingkungannya. Halaman istana yang luas dihiasi dengan berbagai jenis pohon besar dan rumput hijau yang terawat. Di area ini juga terdapat rusa-rusa yang didatangkan dari luar negeri pada masa kolonial, yang kini menjadi salah satu ciri khas Istana Bogor dan menarik perhatian masyarakat.
+</p>
+
+<p>
+Dengan sejarah yang panjang dan peran yang terus berlanjut hingga sekarang, Istana Bogor tidak hanya menjadi saksi bisu masa penjajahan Belanda, tetapi juga menjadi bagian penting dalam perjalanan bangsa Indonesia. Keberadaannya menunjukkan bagaimana sebuah bangunan bersejarah dapat terus dimanfaatkan dan dijaga nilainya dari masa ke masa.
+</p>
+        </p>
+
+        <button onclick="toggleSlider('sliderIstana')">Lihat Foto</button>
+
+        <div id="sliderIstana" class="slider">
+            <button onclick="prevSlide('sliderIstana')">❮</button>
+            <img class="slide" src="istaantwo.jpg">
+            <img class="slide" src="Bogor.jpg">
+            <img class="slide" src="istanafour.jpg">
+            <img class="slide" src="kebunrayaadalahpokonya.jpg">
+            <img class="slide" src="istanaone.jpg">
+             <img class="slide" src="istanafour.jpg">
+               
+            <button onclick="nextSlide('sliderIstana')">❯</button>
+        </div>
+    </div>
+</div>
+
+<!-- KEBUN -->
+<div id="kebun" class="section">
+    <div class="card">
+        <h2>Kebun Raya Bogor</h2>
+        <p>
+           <p>
+Kebun Raya Bogor merupakan salah satu peninggalan bersejarah dari masa penjajahan Belanda yang memiliki peran sangat penting dalam perkembangan ilmu pengetahuan di Indonesia. Kebun ini didirikan pada tahun 1817 oleh seorang ilmuwan asal Jerman bernama Caspar Georg Carl Reinwardt, yang saat itu menjabat sebagai Direktur Pertanian, Seni, dan Ilmu Pengetahuan di Hindia Belanda. Tujuan awal didirikannya kebun ini adalah sebagai tempat penelitian, pengumpulan, dan pengembangan berbagai jenis tanaman tropis dari berbagai wilayah di dunia.
+</p>
+
+<p>
+Pada masa awal berdirinya, Kebun Raya Bogor menjadi pusat penelitian tanaman yang memiliki nilai ekonomi tinggi, seperti rempah-rempah, tanaman obat, dan tanaman perkebunan. Berbagai jenis tanaman dari Asia, Afrika, hingga Amerika dikumpulkan dan ditanam di kebun ini untuk diteliti manfaat serta cara pengembangannya. Hal ini membuat Kebun Raya Bogor menjadi salah satu pusat penelitian botani terbesar dan terpenting di kawasan Asia pada masa itu.
+</p>
+
+<p>
+Seiring berjalannya waktu, kebun ini terus mengalami perkembangan yang pesat. Jumlah koleksi tanaman semakin bertambah dan semakin beragam, mencakup ribuan spesies dari berbagai jenis tumbuhan. Selain itu, berbagai fasilitas pendukung penelitian seperti laboratorium dan pusat dokumentasi juga mulai dibangun untuk mendukung kegiatan ilmiah yang dilakukan di dalamnya.
+</p>
+
+<p>
+Kebun Raya Bogor juga memiliki peran penting dalam upaya konservasi tanaman, terutama tanaman langka dan yang terancam punah. Banyak spesies tanaman yang dilestarikan di tempat ini agar tidak hilang dari alam. Dengan adanya upaya ini, Kebun Raya Bogor tidak hanya berfungsi sebagai tempat penelitian, tetapi juga sebagai pelindung keanekaragaman hayati yang sangat berharga.
+</p>
+
+<p>
+Selain itu, Kebun Raya Bogor juga menjadi tempat pendidikan dan penyebaran ilmu pengetahuan bagi masyarakat. Banyak pelajar, mahasiswa, hingga peneliti dari berbagai daerah datang ke tempat ini untuk belajar mengenai dunia tumbuhan, ekosistem, dan pentingnya menjaga lingkungan. Hal ini menjadikan kebun ini sebagai pusat edukasi yang memiliki manfaat besar bagi generasi sekarang dan masa depan.
+</p>
+
+<p>
+Setelah Indonesia merdeka, Kebun Raya Bogor tetap dipertahankan dan dikelola oleh pemerintah Indonesia. Fungsinya terus berkembang, tidak hanya sebagai pusat penelitian, tetapi juga sebagai tempat wisata edukasi yang terbuka untuk umum. Masyarakat dapat berkunjung untuk menikmati suasana alam yang sejuk sekaligus mendapatkan pengetahuan tentang berbagai jenis tanaman.
+</p>
+
+<p>
+Kebun Raya Bogor juga dikenal dengan keindahan alamnya yang sangat menarik. Di dalamnya terdapat berbagai spot terkenal seperti danau, jembatan, serta pohon-pohon besar yang telah berusia ratusan tahun. Suasana yang tenang dan asri membuat tempat ini menjadi salah satu tujuan wisata favorit di Bogor, baik untuk belajar maupun sekadar bersantai.
+</p>
+
+<p>
+Dengan sejarah yang panjang dan peran yang terus berkembang hingga saat ini, Kebun Raya Bogor tidak hanya menjadi peninggalan dari masa kolonial Belanda, tetapi juga menjadi aset penting bagi Indonesia. Keberadaannya memberikan manfaat besar dalam bidang ilmu pengetahuan, konservasi, pendidikan, dan pariwisata, serta menjadi bukti bahwa warisan sejarah dapat terus dijaga dan dimanfaatkan dari masa ke masa.
+</p>
+        </p>
+
+        <button onclick="toggleSlider('sliderKebun')">Lihat Foto</button>
+
+        <div id="sliderKebun" class="slider">
+            <button onclick="prevSlide('sliderKebun')">❮</button>
+
+            <img class="slide" src="Bogor - Ingang van de botanische tuin.jpg">
+         <img class="slide" src="kebunone.jpg">
+         <img class="slide" src="kebuntwo.jpg">
+            <img class="slide" src="Kompleks Makam Belanda Kebun Raya Bogor, Kec_ Bogor Tengah - Kota Bogor.jpg">
+             <img class="slide" src="kebuntre.jpg">
+             <img class="slide" src="kebunfour.jpg">
+              <img class="slide" src="kebun five.jpg">
+              <img class="slide" src="istanafive.jpg">
+              <img class="slide" src="tanaman1.jpg">
+              <img class="slide" src="kkebun2.jpg">
+            <button onclick="nextSlide('sliderKebun')">❯</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>By Rayyan Raina</p>
+</footer>
+
+<script>
+function showPage(pageId) {
+    let sections = document.querySelectorAll('.section');
+    sections.forEach(section => section.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+
+    // HERO CONTROL
+    let hero = document.querySelector('.hero');
+    if(hero){
+        if(pageId === "home"){
+            hero.style.display = "flex";
+        } else {
+            hero.style.display = "none";
+        }
+    }
+}
+
+let indexes = {};
+
+function toggleSlider(id){
+    let slider = document.getElementById(id);
+
+    if(!indexes[id]) indexes[id] = 0;
+
+    if(slider.style.display === "block"){
+        slider.style.display = "none";
+    } else {
+        slider.style.display = "block";
+        showSlide(id, indexes[id]);
+    }
+}
+
+function showSlide(id, i){
+    let slides = document.querySelectorAll("#"+id+" .slide");
+    slides.forEach(s => s.style.display = "none");
+    slides[i].style.display = "block";
+}
+
+function nextSlide(id){
+    let slides = document.querySelectorAll("#"+id+" .slide");
+    indexes[id] = (indexes[id] + 1) % slides.length;
+    showSlide(id, indexes[id]);
+}
+
+function prevSlide(id){
+    let slides = document.querySelectorAll("#"+id+" .slide");
+    indexes[id] = (indexes[id] - 1 + slides.length) % slides.length;
+    showSlide(id, indexes[id]);
+}
+</script>
+
+</body>
+</html>
